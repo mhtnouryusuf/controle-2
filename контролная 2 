@@ -1,0 +1,24 @@
+#include <iosteam> 
+using namspace std; 
+int main() 
+
+{ 
+   int dgd( int a int b  )
+
+   while ( b ! = 0 )
+
+   { 
+    int r = a % b; 
+    a = b; 
+    b = r; 
+   }
+
+   { 
+    int main ()
+    int a , b ,c,  
+    cout<<" entre les trois nombres : "; 
+    cin >> a >> b >> c; 
+    int result =dgc( dgc ( a , b ), c ) ; 
+    cout << les plus grandes commun divisieur  (pgcd) des trois nombres est " << resulta ";  
+   }
+}
